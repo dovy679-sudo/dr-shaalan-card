@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>د. محمد شعلان — المواعيد والعيادات</title>
+  <style>
+    :root {
+      --bg: #f4f7f9;
+      --card: #ffffff;
+      --primary: #0f4c5c;
+      --accent: #1d7874;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #e4e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px 14px 36px;
+    }
+    .wrap {
+      max-width: 540px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(15, 76, 92, 0.18);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 0.95rem;
+      line-height: 1.65;
+      opacity: 0.96;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 14px;
+      background: rgba(255,255,255,0.16);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--primary);
+    }
+    .btn.primary {
+      background: #128c7e;
+      color: #fff;
+      border-color: #128c7e;
+      grid-column: span 2;
+    }
+    .clinic {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+    }
+    .clinic h2 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+    .address {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .times {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 14px;
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
+      font-size: 0.95rem;
+    }
+    .times li {
+      padding: 4px 0;
+    }
+    .map-btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--primary);
+      color: #fff;
+      padding: 11px 14px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 0.93rem;
+    }
+    .note {
+      background: #eef6f7;
+      border-right: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    .footer {
+      text-align: center;
+      margin-top: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>د. محمد شعلان</h1>
+      <p>استشاري ومدرس أمراض الباطنة والغدد الصماء والسكر وطب المسنين<br>كلية طب قصر العيني — جامعة القاهرة</p>
+      <div class="badge">الحجز بميعاد مسبق • الدخول بأسبقية الحضور</div>
+    </section>
+
+    <div class="actions">
+      <a class="btn primary" href="https://wa.me/201200055308" target="_blank" rel="noopener">تواصل وحجز عبر واتساب</a>
+      <a class="btn" href="tel:+201200055308">اتصال: 01200055308</a>
+      <a class="btn" href="tel:+201116904414">اتصال: 01116904414</a>
+    </div>
+
+    <section class="clinic">
+      <h2>التجمع الأول — مول UMC</h2>
+      <p class="address">الدور الثاني — عيادة رقم 234</p>
+      <ul class="times">
+        <li><strong>الاثنين:</strong> من 8:00 م إلى 10:00 م</li>
+        <li><strong>الأربعاء:</strong> من 6:00 م إلى 8:00 م</li>
+      </ul>
+      <a class="map-btn" href="https://maps.app.goo.gl/MCJNn1KUtFnFVXKK6?g_st=afm" target="_blank" rel="noopener">فتح موقع العيادة على خرائط جوجل</a>
+    </section>
+
+    <section class="clinic">
+      <h2>التجمع الخامس — أوزون مول</h2>
+      <p class="address">الدور الأول — عيادة C120</p>
+      <ul class="times">
+        <li><strong>السبت:</strong> من 9:00 م إلى 10:00 م</li>
+        <li><strong>الأربعاء:</strong> من 8:00 م إلى 9:00 م</li>
+      </ul>
+      <a class="map-btn" href="https://maps.app.goo.gl/keFS9y98S8JjQY8g8?g_st=afm" target="_blank" rel="noopener">فتح موقع العيادة على خرائط جوجل</a>
+    </section>
+
+    <div class="note">
+      يرجى الالتزام بالموعد المحدد للحجز؛ ويتم تنظيم الدخول داخل العيادة بأسبقية الحضور.
+    </div>
+
+    <div class="footer">صحتك تهمنا</div>
+  </div>
+</body>
+</html>
